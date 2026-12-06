@@ -1,0 +1,27 @@
+
+def calculate_distance(input):
+    total_dist = 0
+
+    track = 'oygbvr'
+    start = 'r'
+    for i in range(len(input)):
+        end = input[i]
+
+        start_pos = track.find(start)
+        end_pos = track.find(end)
+
+        if start_pos < end_pos:
+            total_dist += end_pos - start_pos
+        else:
+            total_dist += 6 - (start_pos - end_pos)
+
+        start = end
+
+    return total_dist
+
+with open('2026/02/input.txt') as file:
+    for line in file:
+        line = line.strip()
+        # print(line + ": " + str(calculate_distance(line)))
+        print(str(calculate_distance(line)))
+       

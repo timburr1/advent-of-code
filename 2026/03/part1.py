@@ -1,6 +1,9 @@
+
+# https://adventofcode.com/2026/day/3
+
 grid = []
 
-def count_squares(grid):
+def count_squares(grid) -> int:
     count = 0
 
     for y in range(len(grid)):

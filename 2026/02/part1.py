@@ -1,5 +1,7 @@
 
-def calculate_distance(input):
+# https://adventofcode.com/2026/day/2
+
+def calculate_distance(input: str) -> int:
     total_dist = 0
 
     track = 'oygbvr'

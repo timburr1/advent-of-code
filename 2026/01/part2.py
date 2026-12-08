@@ -1,3 +1,5 @@
+# https://adventofcode.com/2026/day/1
+
 map = dict()
 
 with open('2026/01/input.txt') as file:

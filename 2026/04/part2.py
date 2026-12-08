@@ -1,7 +1,7 @@
 
 # https://adventofcode.com/2026/day/4
 
-def check_instruction_len(k, input) -> bool:
+def check_instruction_len(k: int, input: str) -> bool:
 
     for i in range(k):
         target = ''
@@ -20,7 +20,7 @@ def check_instruction_len(k, input) -> bool:
             
     return True
 
-def shortest_instruction(input) -> int: 
+def shortest_instruction(input: str) -> int: 
     for k in range(1, len(input)):
         if check_instruction_len(k, input):
             return k

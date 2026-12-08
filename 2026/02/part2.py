@@ -1,5 +1,7 @@
 
-def calculate_distance(input):
+# https://adventofcode.com/2026/day/2
+
+def calculate_distance(input: str) -> int:
     total_dist = 0
 
     track = 'oygbvr'
@@ -19,7 +21,7 @@ def calculate_distance(input):
 
     return total_dist
 
-def sort_line(input):
+def sort_line(input: str) -> str:
     result = ""
 
     result += "r" * input.count("r")
